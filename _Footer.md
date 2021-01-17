@@ -1,1 +1,1 @@
-The following image shows how Syllab is look like. Hope that it will be useful for those who want to help with project progress.![](https://user-images.githubusercontent.com/52011799/104851117-0e531800-5904-11eb-89c4-b08dafa2f522.jpeg)
+The following image shows how Syllab is look like. Hope that it will be useful for those who want to help with project progress.  ![](https://user-images.githubusercontent.com/52011799/104851117-0e531800-5904-11eb-89c4-b08dafa2f522.jpeg)
